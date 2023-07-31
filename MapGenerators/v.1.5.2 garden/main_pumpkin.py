@@ -4,7 +4,7 @@
 import numpy as np
 from pyvox.models import Vox, Color
 from pyvox.writer import VoxWriter
-from noise import pnoise2, snoise3
+from noise import snoise3
 import random
 import math
 from MapGenerators.wetgenerator import create_wet_map
